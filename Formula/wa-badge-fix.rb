@@ -1,8 +1,8 @@
 class WaBadgeFix < Formula
   desc "Make WhatsApp's Dock badge count only genuinely unread chats"
   homepage "https://github.com/younes0/wa-badge-fix"
-  url "https://github.com/younes0/wa-badge-fix/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "bc320ce627c7efab61cb9c6369df0f1f39b967c4591faca9c5270ddfa2ba83e2"
+  url "https://github.com/younes0/wa-badge-fix/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "a6fab40d872422c91ed099f177966dac2f534badec9cb140ed84e87dec513188"
   license "MIT"
   head "https://github.com/younes0/wa-badge-fix.git", branch: "main"
 
